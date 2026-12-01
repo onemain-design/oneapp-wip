@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
   "files": [
+    "_next/static/BfVQnnfsiCeucLUfmk4hR/_buildManifest.js",
+    "_next/static/BfVQnnfsiCeucLUfmk4hR/_ssgManifest.js",
     "_next/static/chunks/256.87e6161dec48e03b.js",
     "_next/static/chunks/548.a2a20fd52529d14e.js",
     "_next/static/chunks/599.f3938da6f8765e00.js",
@@ -28,8 +30,6 @@
     "_next/static/css/a7cc71db4a27b6de.css",
     "_next/static/css/a9d9a16b90f532ea.css",
     "_next/static/css/be4723ae44c2f483.css",
-    "_next/static/css/fa977ac7242fa0f4.css",
-    "_next/static/ztvqMPTlcTI2cz0is8lee/_buildManifest.js",
-    "_next/static/ztvqMPTlcTI2cz0is8lee/_ssgManifest.js"
+    "_next/static/css/fa977ac7242fa0f4.css"
   ]
 }
