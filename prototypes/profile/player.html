@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="light-mode">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>OneApp Profile</title>
+    </head>
+    <body>
+        <div data-proto-root style="display: contents"></div>
+        <script>
+            (() => {
+                const share = window.parent.__omfShare;
+                if (!share) {
+                    document.body.textContent = "The Profile prototype could not be loaded.";
+                    return;
+                }
+
+                document.body.className = share.canvasBodyClass;
+
+                const style = document.createElement("style");
+                style.textContent = share.canvasCss;
+                document.head.append(style);
+
+                const run = (source) => {
+                    const script = document.createElement("script");
+                    script.textContent = source;
+                    document.body.append(script);
+                };
+
+                if (share.live) run(share.live.js);
+                run(share.playerJs);
+            })();
+        </script>
+    </body>
+</html>
