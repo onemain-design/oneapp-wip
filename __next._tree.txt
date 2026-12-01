@@ -3,4 +3,4 @@
 :HL["/oneapp-wip/_next/static/css/a9d9a16b90f532ea.css","style"]
 :HL["/oneapp-wip/_next/static/css/4e2f230e5c398b34.css","style"]
 :HL["/oneapp-wip/_next/static/css/be4723ae44c2f483.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"jwK2cs4MZukBOPBQSHfWy"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"eEx8r_9r1z6goO9lK3bSC"}
