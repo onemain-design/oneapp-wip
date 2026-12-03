@@ -1,6 +1,6 @@
-:HL["/oneapp-wip/_next/static/css/0f55afc5fc9f86a3.css","style"]
+:HL["/oneapp-wip/_next/static/css/a94448a25a512b51.css","style"]
 :HL["/oneapp-wip/_next/static/css/2595ad804c84e9d5.css","style"]
 :HL["/oneapp-wip/_next/static/css/a9d9a16b90f532ea.css","style"]
 :HL["/oneapp-wip/_next/static/css/4e2f230e5c398b34.css","style"]
 :HL["/oneapp-wip/_next/static/css/be4723ae44c2f483.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"BfVQnnfsiCeucLUfmk4hR"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"Tdf_qrXOIhylaGfLyv726"}
